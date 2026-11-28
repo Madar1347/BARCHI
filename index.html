@@ -1,0 +1,135 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101b30">
+  <title>BARCHI | بازار ملی بار و کالا</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Tahoma, Arial, sans-serif;
+      background: #f3f5f9;
+      color: #172238;
+    }
+    header {
+      background: #101b30;
+      color: white;
+      padding: 22px 7%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+    .logo { font-size: 30px; font-weight: bold; color: #e9bd61; }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 8px;
+      font-size: 14px;
+    }
+    .hero {
+      background: linear-gradient(120deg,#101b30,#243d60);
+      color: white;
+      text-align: center;
+      padding: 75px 20px;
+    }
+    .hero h1 { font-size: 38px; margin: 0 0 18px; }
+    .hero p { color: #d6dfeb; line-height: 2; }
+    .buttons { margin-top: 28px; }
+    button {
+      border: 0;
+      border-radius: 8px;
+      padding: 13px 22px;
+      margin: 5px;
+      cursor: pointer;
+      font-size: 15px;
+      font-weight: bold;
+    }
+    .gold { background: #e9bd61; color: #101b30; }
+    .light { background: white; color: #101b30; }
+    main { max-width: 1100px; margin: auto; padding: 35px 18px; }
+    h2 { text-align: center; margin-bottom: 28px; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+      gap: 18px;
+    }
+    .card {
+      background: white;
+      border-radius: 13px;
+      padding: 25px;
+      box-shadow: 0 4px 18px #17223810;
+      text-align: center;
+    }
+    .card .symbol { font-size: 38px; }
+    .card p { color: #68758a; line-height: 1.9; }
+    footer {
+      background: #101b30;
+      color: white;
+      text-align: center;
+      padding: 25px;
+      margin-top: 30px;
+    }
+    @media(max-width:600px) {
+      .hero h1 { font-size: 27px; }
+      header { justify-content: center; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">BARCHI</div>
+    <nav>
+      <a href="#cargo">بازار بار</a>
+      <a href="#goods">بازار عمده</a>
+      <a href="#services">خدمات</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>بازار ملی بار و کالا</h1>
+    <p>بار پیدا کن، کالا معامله کن، راننده پیدا کن.<br>
+    همه فرصت‌های تجارت و حمل‌ونقل در یک پلتفرم.</p>
+    <div class="buttons">
+      <button class="gold" onclick="alert('بخش ثبت آگهی در حال توسعه است')">ثبت آگهی رایگان</button>
+      <button class="light" onclick="document.getElementById('goods').scrollIntoView()">مشاهده بازار</button>
+    </div>
+  </section>
+
+  <main>
+    <h2>خدمات BARCHI</h2>
+    <div class="grid">
+      <div class="card" id="cargo">
+        <div class="symbol">🚛</div>
+        <h3>بازار بار</h3>
+        <p>ثبت بار و پیدا کردن راننده در سراسر ایران.</p>
+      </div>
+      <div class="card" id="goods">
+        <div class="symbol">📦</div>
+        <h3>خرید و فروش عمده</h3>
+        <p>معاملات عمده کالا در تمام استان‌های ایران.</p>
+      </div>
+      <div class="card">
+        <div class="symbol">🚚</div>
+        <h3>معرفی ناوگان</h3>
+        <p>ارتباط صاحبان خودرو با صاحبان بار.</p>
+      </div>
+      <div class="card" id="services">
+        <div class="symbol">🤝</div>
+        <h3>خدمات تجاری</h3>
+        <p>ارتباط مستقیم خریداران و فروشندگان.</p>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="logo">BARCHI</div>
+    <p>بازار ملی کالا و حمل‌ونقل ایران</p>
+    <small>© 2026 BARCHI</small>
+  </footer>
+</body>
+</html>
